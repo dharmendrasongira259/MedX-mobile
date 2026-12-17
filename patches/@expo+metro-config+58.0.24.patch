@@ -1,0 +1,13 @@
+diff --git a/node_modules/@expo/metro-config/build/transform-worker/utils/moduleMapper.js b/node_modules/@expo/metro-config/build/transform-worker/utils/moduleMapper.js
+index fee3458..1504a76 100644
+--- a/node_modules/@expo/metro-config/build/transform-worker/utils/moduleMapper.js
++++ b/node_modules/@expo/metro-config/build/transform-worker/utils/moduleMapper.js
+@@ -67,7 +67,7 @@ const expoMetroBasepath = requireResolveBasepath('@expo/metro');
+     'metro-source-map': expoMetroBasepath,
+     'metro-transform-plugins': expoMetroBasepath,
+     'metro-transform-worker': expoMetroBasepath,
+-    '@expo/metro-config': requireResolveBasepath('expo')
++    '@expo/metro-config': requireResolveBasepath('@expo/metro-config')
+ };
+ const escapeDependencyName = (dependency)=>dependency.replace(/[*.?()[\]]/g, (x)=>`\\${x}`);
+ const dependenciesToRegex = (dependencies)=>new RegExp(`^(${dependencies.map(escapeDependencyName).join('|')})($|/.*)`);
